@@ -11,6 +11,23 @@ Some among us care about our city's politics, but simply don't have the devotion
 5. doing due diligence to determine the vote outcome
 6. following up with feedback on the vote outcome.
 
-One poss
+Possible user experience from citizen's POV:
 
-\* Will likely involve manual summarizing by administrators. Could be crowd-sourced to passionate users.
+1. **Install** the app.
+2. **Collect interest data.**
+3. **Notification of upcoming votes.**
+4. **Citizen voting.**
+5. **Inform elected representative.**
+6. **Notification of results.**
+7. **Citizen feedback.**
+8. **Generate followup report.**
+
+On the server side, the following activities facilitate the above process:
+
+* scraping upcoming agenda items
+  * tags for cross-reference with user-interest \*
+  * location (eg. ward-specific item in Toronto)
+  * summaries of fulltext \*
+* scraping final voting records
+
+\* Will likely involve manual effort by administrators. Could be crowd-sourced to passionate users.
