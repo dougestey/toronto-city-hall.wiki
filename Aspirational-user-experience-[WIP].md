@@ -4,7 +4,7 @@ Some among us care about our city's politics, but simply don't have the devotion
 
 1. tracking meeting schedules,
 2. determining when the agendas for upcoming meetings will be released,
-3. on release, reading through the dozens of verbose agenda items writing in quasi-legalese,
+3. on release, reading through the dozens of verbose agenda items,
 4. reaching out to our representatives before the vote, and then
 5. doing due diligence to determine the vote outcome
 6. following up with feedback on the vote outcome.
