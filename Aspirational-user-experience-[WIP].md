@@ -1,0 +1,1 @@
+\* Will likely involve manual summarizing by administrators. Could be crowd-sourced to passionate users.
