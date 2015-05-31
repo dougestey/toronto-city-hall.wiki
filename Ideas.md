@@ -3,3 +3,5 @@
     * http://app.toronto.ca/tmmis/viewAgendaItemHistory.do?item=2015.CC6.3
     * https://twitter.com/jacolineloewen
     * http://topsy.com/s?q=from%3Ajacolineloewen
+
+* for the "citizen feedback" phase of the user flow, indicating extreme disappointment or contentment should "cost" the citizen user more. For example, a simple drag-and-drop scale of 1-5 had no cost, and in fact might be simpler to indicate an extreme (eg. One fresh all the way to the right). So perhaps we could cost users time to express extreme opinions sheet the fact, by having a scalar rating system that's bumped up by exponentially smaller and smaller increments per tap. So the first tap on a 0.00 to 10.00 scale might be 0.25, but the final tap to top of at 10 might only occur after 50 taps. 
