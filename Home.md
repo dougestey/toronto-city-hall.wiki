@@ -39,8 +39,4 @@ On the server side, the following activities facilitate the above process:
 * The target users are engaged citizens. Many open government tools have found a niche targeting communicators and aggregators (journalists, bloggers, policy wonks, etc.), but we are explicitly targeting "normal" people.
 * We are attempting engagement, not simply notification. Actions should feel tangible. You provide input, and it's later framed as either "they listened to you" or "you were ignored", thereby making it feel participatory. The end goal is not a "sign up for notifications" system, but a "provide feedback and understand if you're heard" system.
 
-#### Ideas
-
-* Unique URLs for reports emailed to councillors, so that we essentially get a "read receipt" and can tell citizens whether their representatives are even reading their input. From the representatives POV, it creates a bit of a "damned if you do, damned if you don't" situation around accessing the reports :)
-
 \* Will likely involve manual effort by administrators. Could be crowd-sourced to passionate users.
