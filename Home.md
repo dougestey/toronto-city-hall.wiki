@@ -26,6 +26,8 @@ Possible user experience from citizen's POV:
 7. **Citizen feedback.** Optional. Allow citizens the opportunity to express their feelings about the final vote results. (eg. _"How disappointed/satisfied are you with the vote on this item? 1 2 3 4 5"_)
 8. **Generate followup report.** Results available publicly. This particularly helps representatives understand how strongly voters feel on specific issues, in regards to their being listened to or ignored.
 
+#### Server-side tasks
+
 On the server side, the following activities facilitate the above process:
 
 * scraping upcoming agenda items
