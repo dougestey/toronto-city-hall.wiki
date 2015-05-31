@@ -10,4 +10,4 @@
 
 * For user data collection (#2 in user flow), can use a token with the `user_likes` OAuth scope to parse through all users likes and do semantic analysis to match against our internal categories.
   * [Sample API call to `/me/likes`](https://developers.facebook.com/tools/explorer/145634995501895/?method=GET&path=me%2Flikes%3Ffields%3Dcategory%2Ccategory_list%2Cname%26limit%3D200&)
-  * [Demo of AlchemyLanguage API](http://www.alchemyapi.com/products/demo/alchemylanguage): for semantic analysis, we could feed a cleaned of version of the like list into their service, and get some taxonomy terms for suggested interests.
+  * [Demo of AlchemyLanguage API](http://www.alchemyapi.com/products/demo/alchemylanguage): for semantic analysis, we could feed a cleaned up version of the above like list into their service, and get some taxonomy terms to generate suggested interests.
