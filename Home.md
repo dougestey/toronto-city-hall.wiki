@@ -36,7 +36,7 @@ On the server side, the following activities facilitate the above process:
   * summaries of fulltext \*
 * scraping final voting records
 
-<sub>\* Will likely involve manual effort by administrators. Could be crowd-sourced to passionate users.</sub>
+\* <sup>Will likely involve manual effort by administrators. Could be crowd-sourced to passionate users.</sup>
 
 #### Tentative Goals
 
