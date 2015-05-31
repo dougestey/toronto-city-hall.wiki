@@ -20,7 +20,7 @@ Possible user experience from citizen's POV:
 1. **Install** the app.
 2. **Collect interest data.**
 3. **Notification of upcoming votes.** When upcoming agendas are published, use the user's data to inform them of items that might be of interest. (eg. _"You have 3 new city hall votes!"_)
-4. **Citizen voting.** Use a Tinder-like interface to vote YES or NO on summarized agenda items.
+4. **Citizen voting.** Use a swiping interface to vote YES or NO on summarized agenda items.
 5. **Inform elected representative.** (eg. _"85% of your voters say YES. Click here for demographic breakdown."_)
 6. **Notification of results.** Let citizens know how their representatives voted on the items that they themselves took the time to provide input on.
 7. **Citizen feedback.** Optional. Allow citizens the opportunity to express their feelings about the final vote results. (eg. _"How disappointed/satisfied are you with the vote on this item? 1 2 3 4 5"_)
@@ -37,7 +37,7 @@ On the server side, the following activities facilitate the above process:
 #### Tentative Goals
 
 * The target users are engaged citizens. Many open government tools have found a niche targeting communicators and aggregators (journalists, bloggers, policy wonks, etc.), but we are explicitly targeting "normal" people.
-* We are attempting engagement, not simply notification. Actions should feel tangible. You provide input, and it's later framed as either "they listened to you" or "you were ignored", thereby making it feel participatory. The end goal is not a "sign up for notifications" system, but a "provide feedback and understand if you've heard" system.
+* We are attempting engagement, not simply notification. Actions should feel tangible. You provide input, and it's later framed as either "they listened to you" or "you were ignored", thereby making it feel participatory. The end goal is not a "sign up for notifications" system, but a "provide feedback and understand if you're heard" system.
 
 #### Ideas
 
