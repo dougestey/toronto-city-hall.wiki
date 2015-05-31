@@ -1,0 +1,5 @@
+* It seems that a common class of agenda item is an "appointment", where someone is assigned to a role for a term. This might be a type of item that many would want to ignore, but one thing that might make it more actionable or creating a learning moment, might be to parse for names, find twitter handles, and show public engagement profiles fetched from Twitter or other social media sites. After all, this is a measure of accessability to the public, and probably something those in public office should lean towards. Topsy is the one official Twitter partner that allows analytics API access.
+  * Example: **Jacoline Loewen** to _Toronto Atmospheric Fund Board of Directors_
+    * http://app.toronto.ca/tmmis/viewAgendaItemHistory.do?item=2015.CC6.3
+    * https://twitter.com/jacolineloewen
+    * http://topsy.com/s?q=from%3Ajacolineloewen
