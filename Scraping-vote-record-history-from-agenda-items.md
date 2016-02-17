@@ -19,7 +19,7 @@ From there, these are xpaths for interesting fields
 |-------|---------|-------|
 | vote descriptions (array) | `2 - Motion to Adopt Item as Amended moved by Councillor Jim Karygiannis (Carried)` (one array item) | `//table[@class="renderVoteTable"]/../i[*]` |
 | vote type | `(Amend Item)` | `//table[@class="renderVoteTable"]/tbody/tr[1]/td[1]/font[2]/text()` |
-| vote date | `Jan-22-2016` | `//table[@class="renderVoteTable"]/tbody/tr[1]/td[2]//font/text()` |
+| vote date | `Jan-22-2016` or `Jan-22-2016 3:20 PM` | `//table[@class="renderVoteTable"]/tbody/tr[1]/td[2]//font/text()` |
 | result data | `esult: Carried	Majority Required` | `//table[@class="renderVoteTable"]/tbody/tr[2]//table//tr[1]` |
 | yes data | `Yes: 4	Glenn De Baeremaeker, Jim Karygiannis, Giorgio Mammoliti, Cesar Palacio (Chair)` | `//table[@class="renderVoteTable"]/tbody/tr[2]//table//tr[2]` |
 | no data | `No: 1	Josh Matlow ` | `//table[@class="renderVoteTable"]/tbody/tr[2]//table//tr[3]` |
