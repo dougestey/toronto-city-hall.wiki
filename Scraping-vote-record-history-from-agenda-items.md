@@ -24,3 +24,7 @@ From there, these are xpaths for interesting fields
 | yes data | `Yes: 4	Glenn De Baeremaeker, Jim Karygiannis, Giorgio Mammoliti, Cesar Palacio (Chair)` | `//table[@class="renderVoteTable"]/tbody/tr[2]//table//tr[2]` |
 | no data | `No: 1	Josh Matlow ` | `//table[@class="renderVoteTable"]/tbody/tr[2]//table//tr[3]` |
 | absent data | `Absent: 1	Frank Di Giorgio ` | `//table[@class="renderVoteTable"]/tbody/tr[2]//table//tr[4]` |
+
+Actually, a better point of orientation is probably the table containing the "Motions" section, as this is the section in which the vote data lives:
+
+    //table[.//font[@face="Arial" and @size=3]/b[contains(text(), "Motions")]]/tbody/tr[2]
