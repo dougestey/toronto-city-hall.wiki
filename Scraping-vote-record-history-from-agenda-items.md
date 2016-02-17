@@ -27,4 +27,4 @@ From there, these are xpaths for interesting fields
 
 Actually, a better point of orientation is probably the table containing the "Motions" section, as this is the section in which the vote data lives:
 
-    //table[.//font[@face="Arial" and @size=3]/b[contains(text(), "Motions")]]/tbody/tr[2]
+    $x('./tbody/tr[2]/td/font/i', $x('//table[.//font[@face="Arial" and @size=3]/b[contains(text(), "Motions")]]')[0])
