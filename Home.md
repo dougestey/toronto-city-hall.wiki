@@ -18,7 +18,7 @@ Some among us care about our city's politics, but simply don't have the devotion
 Possible user experience from citizen's POV:
 
 1. **Install** the app.
-2. **Collect interest data.**
+2. **Collect interest data.** (Optional: silently collected via sign-up platform, ie. Facebook)
 3. **Notification of upcoming votes.** When upcoming agendas are published, use the user's data to inform them of items that might be of interest. (eg. _"You have 3 new city hall votes!"_)
 4. **Citizen voting.** Use a swiping interface to vote YES or NO on summarized agenda items.
 5. **Inform elected representative.** (eg. _"85% of your voters say YES. Click here for demographic breakdown."_)
